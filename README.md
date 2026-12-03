@@ -1,6 +1,11 @@
 # Segundo Cérebro do Negócio
 Guarde o que sua IA precisa saber para ajudar você a criar conteúdo, vender e tomar decisões.
 
+## Painel visual
+[Abrir a demonstração pública](https://foruay.github.io/segundo-cerebro/painel/). Selecione uma área do mapa, encontre uma ficha e use **Editar no GitHub** para registrar alterações na sua própria cópia.
+
+Para usar o painel com os arquivos da sua **cópia privada**, abra **Code → Codespaces** nessa cópia. No terminal, execute `python3 painel/servir.py`. Em **Ports**, mantenha a porta **8000** privada e abra o endereço no navegador. O painel lê o conteúdo do Codespace em execução. Para trazer alterações já salvas pelo editor do GitHub, sincronize a sua branch e recarregue o painel.
+
 ## Comece pelo navegador
 1. Na página deste projeto no GitHub, use **Use this template → Create a new repository** se disponível. Se você recebeu o ZIP, extraia os arquivos, crie um repositório e use **Add file → Upload files** para enviar o conteúdo. Escolha **Private** para sua cópia de trabalho.
 2. Abra sua cópia em um assistente com acesso de escrita ao repositório, como o Codex. Cole: **Leia AGENTS.md e me entreviste para montar o segundo cérebro do meu negócio.**
