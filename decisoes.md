@@ -1,3 +1,3 @@
-# Decis�es do neg�cio
+# Decisões do negócio
 
-Para cada decis�o aprovada, registre data, decis�o, motivo e quando revisar.
+Para cada decisão aprovada, registre data, decisão, motivo e quando revisar.
