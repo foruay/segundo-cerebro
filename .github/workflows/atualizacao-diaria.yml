@@ -1,0 +1,57 @@
+name: Atualização diária do negócio
+on:
+  schedule:
+    - cron: '17 21 * * *'
+  workflow_dispatch:
+  issue_comment:
+    types: [created]
+
+permissions: {}
+
+jobs:
+  abrir:
+    if: github.event.repository.private && github.event_name != 'issue_comment'
+    runs-on: ubuntu-latest
+    concurrency: check-in-abrir
+    permissions:
+      issues: write
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const date = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo' }).format(new Date());
+            const title = 'Atualização do negócio · ' + date;
+            const since = new Date(Date.now() - 48 * 3600000).toISOString();
+            for await (const page of github.paginate.iterator(github.rest.issues.listForRepo, {owner, repo, state:'all', since, per_page:100})) {
+              if (page.data.some(issue => issue.title === title && issue.user.login === 'github-actions[bot]')) return;
+            }
+            const mention = context.payload.repository.owner.type === 'User' ? '@' + owner + ', ' : '';
+            await github.rest.issues.create({owner, repo, title, body: mention + 'como foi o dia no negócio? Responda em um comentário, pelo celular ou computador.\n\n1. O que mudou hoje?\n2. Qual decisão ou combinado vale guardar?\n3. Qual é o próximo passo e para quando?\n\nUma frase já serve. Cada comentário autorizado vira um registro em diario/. Para corrigir, envie outro comentário com a correção.'});
+
+  registrar:
+    if: github.event.repository.private && github.event_name == 'issue_comment' && github.event.issue.user.login == 'github-actions[bot]' && startsWith(github.event.issue.title, 'Atualização do negócio · ')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const {owner, repo} = context.repo;
+            const {issue, comment, repository} = context.payload;
+            const match = /^Atualização do negócio · (\d{4}-\d{2}-\d{2})$/.exec(issue.title);
+            if (!match || issue.pull_request || issue.user.login !== 'github-actions[bot]' || comment.user.type !== 'User') return;
+            const access = await github.rest.repos.getCollaboratorPermissionLevel({owner,repo,username:comment.user.login});
+            if (!['admin','write','maintain'].includes(access.data.permission)) return;
+            const path = 'diario/' + match[1] + '/' + comment.id + '.md';
+            const text = '# Atualização de ' + match[1] + '\n\n' + comment.body.trim() + '\n\n[Comentário original](' + comment.html_url + ')\n';
+            try {
+              await github.rest.repos.createOrUpdateFileContents({owner,repo,path,branch:repository.default_branch,message:'Registra atualização de ' + match[1],content:Buffer.from(text).toString('base64')});
+            } catch (err) {
+              if (![409,422].includes(err.status)) throw err;
+              const existing = await github.rest.repos.getContent({owner,repo,path,ref:repository.default_branch});
+              if (Buffer.from(existing.data.content,'base64').toString() !== text) throw err;
+            }
+            await github.rest.issues.update({owner,repo,issue_number:issue.number,state:'closed'});
