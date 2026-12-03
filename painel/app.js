@@ -5,11 +5,13 @@ const groups = [
 ];
 let files = [], selected = '', repo, branch, local = false, version = 0;
 function group(path) {
+  if (path.startsWith('diario/')) return 'Diário';
   if (path.startsWith('agentes/')) return 'Agentes';
   if (path.startsWith('negociacoes/')) return 'Negociações';
   return ({'negocio.md':'Perfil','decisoes.md':'Decisões'})[path] || 'Guia';
 }
 function title(path) {
+  if (path.startsWith('diario/')) return 'Atualização de ' + path.split('/')[1];
   return ({'README.md':'Comece aqui','AGENTS.md':'Instruções da IA','negocio.md':'Perfil do negócio','decisoes.md':'Decisões do negócio','agentes/README.md':'Seus agentes','negociacoes/modelo.md':'Modelo de negociação'})[path] || path.split('/').pop().replace(/\.md$/i,'').replace(/[-_]/g,' ');
 }
 function node(tag, text) { const n=document.createElement(tag); n.textContent=text; return n; }
