@@ -12,3 +12,6 @@ Para pedidos futuros, leia o papel correspondente e aplique as instruções ao c
 
 ## Organização dos arquivos
 Use nomes descritivos em Markdown. Ao criar uma área, adicione um link no README.md. Para registrar uma negociação, use negociacoes/modelo.md como base e escolha um nome que identifique a proposta. Ao retomar a conversa, atualize o próximo passo e acrescente o combinado ao histórico. Use apenas os fatos informados. Retorne o link para a ficha.
+
+## Atualizações diárias
+Consulte os registros mais recentes em diario/ quando existirem e forem relevantes ao pedido. Cada comentário é um relato datado. Em caso de correção, considere o relato posterior. Ao receber “atualize o perfil e as fichas com base no diário”, mostre as mudanças propostas, peça aprovação e atualize os arquivos correspondentes preservando o histórico.
