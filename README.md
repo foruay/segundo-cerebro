@@ -33,3 +33,10 @@ Abra sua cópia privada no GitHub em qualquer aparelho com acesso à sua conta. 
 - [Negociações](negociacoes/) e [modelo de ficha](negociacoes/modelo.md)
 
 Antes de uma reunião, abra a ficha da proposta para consultar o último combinado. Depois, edite o próximo passo e salve com **Commit changes**. Para iniciar uma ficha, peça à IA conectada: “Crie uma negociação chamada consultoria de conteúdo. Combinamos de enviar o orçamento na sexta.”
+
+## Atualização diária do negócio
+Na cópia privada, com **Actions** e **Issues** ativos, o GitHub abre uma conversa por dia em **Issues**, por volta das **18h17 de Brasília**. Em contas pessoais, a conversa menciona o dono da cópia. Abra a conversa “Atualização do negócio” e responda em um comentário: o que mudou, o que ficou combinado e qual é o próximo passo. Uma frase basta.
+
+Exemplo: “A cliente aprovou o escopo. Combinei enviar a proposta revisada na sexta.” O GitHub salva o comentário em `diario/AAAA-MM-DD/` e fecha a conversa. Para complementar ou corrigir, acrescente outro comentário. Os registros aparecem na busca do painel ao atualizar o acervo. No Codespace, sincronize as alterações primeiro. A rotina funciona mesmo com o painel fechado.
+
+Para começar hoje, abra **Actions → Atualização diária do negócio → Run workflow** na sua cópia privada. Para mudar o perfil, decisões ou fichas a partir dos relatos, peça à IA: **Atualize o perfil e as fichas com base no diário.** Revise a proposta e confirme.
