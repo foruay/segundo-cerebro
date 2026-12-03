@@ -1,15 +1,15 @@
-# Perfil do neg�cio
+# Perfil do negócio
 
-Situa��o: aguardando entrevista.
+Situação: aguardando entrevista.
 
 ## Oferta e resultado para o cliente
 
-## P�blico e obje��es
+## Público e objeções
 
-## Prioridade dos pr�ximos 30 dias
+## Prioridade dos próximos 30 dias
 
 ## Rotina e canais
 
 ## Voz da marca e exemplos
 
-## Limites e informa��es a confirmar
+## Limites e informações a confirmar
