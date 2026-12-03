@@ -1,13 +1,23 @@
-# Segundo C�rebro do Neg�cio
-Guarde o que sua IA precisa saber para ajudar voc� a criar conte�do, vender e tomar decis�es.
+# Segundo Cérebro do Negócio
+Guarde o que sua IA precisa saber para ajudar você a criar conteúdo, vender e tomar decisões.
 
 ## Comece pelo navegador
-1. Na p�gina deste projeto no GitHub, use **Use this template  Create a new repository** se dispon�vel. Se voc� recebeu o ZIP, extraia os arquivos, crie um reposit�rio e use **Add file  Upload files** para enviar o conte�do. Escolha **Private** para sua c�pia de trabalho.
-2. Abra sua c�pia em um assistente com acesso de escrita ao reposit�rio, como o Codex. Cole: **Leia AGENTS.md e me entreviste para montar o segundo c�rebro do meu neg�cio.**
-3. Responda uma pergunta por vez. Confira o resumo e aprove a grava��o. Se o assistente trabalhar em uma branch, revise e incorpore as mudan�as na sua c�pia.
-4. Fa�a seu primeiro pedido: **Use meu perfil para escrever um post sobre a principal d�vida do meu cliente.** Confira se o texto reflete sua oferta, seu tom e seu objetivo.
+1. Na página deste projeto no GitHub, use **Use this template → Create a new repository** se disponível. Se você recebeu o ZIP, extraia os arquivos, crie um repositório e use **Add file → Upload files** para enviar o conteúdo. Escolha **Private** para sua cópia de trabalho.
+2. Abra sua cópia em um assistente com acesso de escrita ao repositório, como o Codex. Cole: **Leia AGENTS.md e me entreviste para montar o segundo cérebro do meu negócio.**
+3. Responda uma pergunta por vez. Confira o resumo e aprove a gravação. Se o assistente trabalhar em uma branch, revise e incorpore as mudanças na sua cópia.
+4. Faça seu primeiro pedido: **Use meu perfil para escrever um post sobre a principal dúvida do meu cliente.** Confira se o texto reflete sua oferta, seu tom e seu objetivo.
 
-Se sua IA s� conversa, anexe AGENTS.md e negocio.md ao chat. Depois da aprova��o, pe�a cada arquivo completo, crie ou edite os caminhos indicados na sua c�pia e salve com **Commit changes**.
+Se sua IA só conversa, anexe AGENTS.md e negocio.md ao chat. Depois da aprovação, peça cada arquivo completo, crie ou edite os caminhos indicados na sua cópia e salve com **Commit changes**.
 
 ## No dia a dia
-Para mudar uma oferta, diga "Minha oferta mudou" e descreva a mudan�a. Para registrar uma decis�o, explique o que decidiu e por qu�. Mantenha dados pessoais de clientes e credenciais fora das notas.
+Para mudar uma oferta, diga “Minha oferta mudou” e descreva a mudança. Para registrar uma decisão, explique o que decidiu e por quê. Mantenha dados pessoais de clientes e credenciais fora das notas.
+
+## Consultar o negócio pelo celular
+Abra sua cópia privada no GitHub em qualquer aparelho com acesso à sua conta. As informações salvas no repositório continuam disponíveis mesmo se você trocar ou perder o computador.
+
+- [Perfil do negócio](negocio.md)
+- [Decisões](decisoes.md)
+- [Agentes personalizados](agentes/README.md)
+- [Negociações](negociacoes/) e [modelo de ficha](negociacoes/modelo.md)
+
+Antes de uma reunião, abra a ficha da proposta para consultar o último combinado. Depois, edite o próximo passo e salve com **Commit changes**. Para iniciar uma ficha, peça à IA conectada: “Crie uma negociação chamada consultoria de conteúdo. Combinamos de enviar o orçamento na sexta.”
