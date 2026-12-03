@@ -4,7 +4,14 @@ Guarde o que sua IA precisa saber para ajudar você a criar conteúdo, vender e 
 ## Painel visual
 [Abrir a demonstração pública](https://foruay.github.io/segundo-cerebro/painel/). Selecione uma área do mapa, encontre uma ficha e use **Editar no GitHub** para registrar alterações na sua própria cópia.
 
-Para usar o painel com os arquivos da sua **cópia privada**, abra **Code → Codespaces** nessa cópia. No terminal, execute `python3 painel/servir.py`. Em **Ports**, mantenha a porta **8000** privada e abra o endereço no navegador. O painel lê o conteúdo do Codespace em execução. Para trazer alterações já salvas pelo editor do GitHub, sincronize a sua branch e recarregue o painel.
+### Abrir meu painel privado
+
+1. [Crie sua cópia do modelo](https://github.com/foruay/segundo-cerebro/generate), dê um nome ao negócio e escolha **Private**.
+2. **Dentro da sua cópia**, abra **Code → Codespaces → Create codespace on main**. Na primeira vez, aguarde o GitHub preparar o ambiente.
+3. O painel inicia automaticamente. Se o navegador não abrir a página, entre na aba **Ports** e clique no endereço da porta **8000**, chamada **Meu segundo cérebro**. Mantenha a visibilidade **Private**.
+
+Nos próximos acessos, retome o mesmo ambiente em [Meus Codespaces](https://github.com/codespaces). Você pode guardar o endereço privado nos favoritos do celular. Ele funciona com sua conta enquanto o ambiente está em execução. O painel lê os arquivos da cópia de trabalho; se fizer edições no site do GitHub, use **Controle do Código-Fonte → Sincronizar Alterações** no Codespace e recarregue o painel.
+
 
 ## Comece pelo navegador
 1. Na página deste projeto no GitHub, use **Use this template → Create a new repository** se disponível. Se você recebeu o ZIP, extraia os arquivos, crie um repositório e use **Add file → Upload files** para enviar o conteúdo. Escolha **Private** para sua cópia de trabalho.
