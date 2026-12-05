@@ -1,6 +1,17 @@
 # Segundo Cérebro do Negócio
 Guarde o que sua IA precisa saber para ajudar você a criar conteúdo, vender e tomar decisões.
 
+## Comece em 1 minuto
+Abra o Claude e cole esta mensagem:
+
+```
+Monte o segundo cérebro do meu negócio com o modelo https://github.com/foruay/segundo-cerebro. Leia o AGENTS.md e siga a Instalação.
+```
+
+Com o Claude Code (no app do Claude para computador, no terminal ou em claude.ai/code), ele mesmo cria a sua cópia **privada** no GitHub e começa a entrevista. No chat comum do Claude, ele manda o link para você criar a cópia com um clique e conduz a entrevista do mesmo jeito.
+
+Prefere fazer tudo à mão? Veja o [passo a passo com prints](manual/README.md).
+
 ## Painel visual
 [Abrir a demonstração pública](https://foruay.github.io/segundo-cerebro/painel/). Selecione uma área do mapa, encontre uma ficha e use **Editar no GitHub** para registrar alterações na sua própria cópia.
 

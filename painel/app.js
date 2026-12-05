@@ -13,7 +13,7 @@ function group(path) {
 }
 function title(path) {
   if (path.startsWith('diario/')) return 'Atualização de ' + path.split('/')[1];
-  return ({'README.md':'Comece aqui','AGENTS.md':'Instruções da IA','negocio.md':'Perfil do negócio','decisoes.md':'Decisões do negócio','agentes/README.md':'Seus agentes','negociacoes/modelo.md':'Modelo de negociação','manual/README.md':'Passo a passo com imagens'})[path] || path.split('/').pop().replace(/\.md$/i,'').replace(/[-_]/g,' ');
+  return ({'README.md':'Comece aqui','AGENTS.md':'Instruções da IA','CLAUDE.md':'Instruções do Claude','negocio.md':'Perfil do negócio','decisoes.md':'Decisões do negócio','agentes/README.md':'Seus agentes','negociacoes/modelo.md':'Modelo de negociação','manual/README.md':'Passo a passo com imagens'})[path] || path.split('/').pop().replace(/\.md$/i,'').replace(/[-_]/g,' ');
 }
 function node(tag, text) { const n=document.createElement(tag); n.textContent=text; return n; }
 function draw() {
