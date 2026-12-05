@@ -1,7 +1,8 @@
 const el = id => document.getElementById(id);
 const groups = [
-  ['Perfil','◈',50,17,'#cae89b'], ['Decisões','◇',82,50,'#fac891'],
-  ['Negociações','⇄',50,83,'#a3d5f1'], ['Agentes','✧',18,50,'#cdb4ed']
+  ['Perfil','◈',50,17,'#cae89b'], ['Decisões','◇',81,40,'#fac891'],
+  ['Negociações','⇄',69,77,'#a3d5f1'], ['Diário','✎',31,77,'#f4a3b4'],
+  ['Agentes','✧',19,40,'#cdb4ed']
 ];
 let files = [], selected = '', repo, branch, local = false, version = 0;
 function group(path) {
@@ -24,7 +25,7 @@ function draw() {
     const b=node('button',title(p)); b.append(node('em',p)); b.onclick=()=>openFile(p); el('list').append(b);
   }
   if (!matches.length) el('list').textContent='Nenhum arquivo encontrado.';
-  Array.from(el('nodes').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(groups[i][0]===selected)));
+  Array.from(el('nodes').children).forEach((b,i)=>{b.setAttribute('aria-pressed',String(groups[i][0]===selected));const n=files.filter(p=>group(p)===groups[i][0]).length;b.querySelector('small').textContent=n+(n===1?' ficha':' fichas')});
 }
 function encoded(path){return path.split('/').map(encodeURIComponent).join('/')}
 async function get(url,json=false){const r=await fetch(url);if(!r.ok)throw Error(String(r.status));return json?r.json():r.text()}
@@ -70,6 +71,6 @@ async function start(){
   }catch{el('list').textContent='Não foi possível carregar o acervo. Recarregue a página ou abra o repositório.'}
 }
 for(const [name,icon,x,y,color] of groups){
-  const b=node('button','');b.className='node';b.style.left=x+'%';b.style.top=y+'%';b.style.setProperty('--accent',color);const glyph=node('span',icon);glyph.setAttribute('aria-hidden','true');b.append(glyph,name);b.onclick=()=>{selected=selected===name?'':name;draw()};el('nodes').append(b)
+  const b=node('button','');b.className='node';b.style.left=x+'%';b.style.top=y+'%';b.style.setProperty('--accent',color);const glyph=node('span',icon);glyph.setAttribute('aria-hidden','true');b.append(glyph,name,node('small',''));b.onclick=()=>{selected=selected===name?'':name;draw()};el('nodes').append(b)
 }
 el('all').onclick=()=>{selected='';draw()};el('search').oninput=draw;el('close').onclick=()=>el('reader').close();start();
