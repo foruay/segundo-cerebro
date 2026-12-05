@@ -1,7 +1,6 @@
 {
   "name": "Segundo Cérebro",
   "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
-  "postStartCommand": "nohup python3 -u painel/servir.py </dev/null >/tmp/segundo-cerebro-painel.log 2>&1 &",
   "forwardPorts": [
     8000
   ],
@@ -10,5 +9,8 @@
       "label": "Meu segundo cérebro",
       "onAutoForward": "openBrowserOnce"
     }
+  },
+  "postAttachCommand": {
+    "painel": "python3 -u painel/servir.py"
   }
 }

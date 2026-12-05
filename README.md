@@ -6,9 +6,9 @@ Guarde o que sua IA precisa saber para ajudar você a criar conteúdo, vender e 
 
 ### Abrir meu painel privado
 
-1. [Crie sua cópia do modelo](https://github.com/foruay/segundo-cerebro/generate), dê um nome ao negócio e escolha **Private**.
+1. [Crie sua cópia do modelo](https://github.com/foruay/segundo-cerebro/generate), dê um nome ao negócio e troque a visibilidade de **Public** para **Private** (o GitHub vem com Public marcado).
 2. **Dentro da sua cópia**, abra **Code → Codespaces → Create codespace on main**. Na primeira vez, aguarde o GitHub preparar o ambiente.
-3. O painel inicia automaticamente. Se o navegador não abrir a página, entre na aba **Ports** e clique no endereço da porta **8000**, chamada **Meu segundo cérebro**. Mantenha a visibilidade **Private**.
+3. O painel inicia automaticamente. Na primeira abertura o VS Code pergunta se você confia nos autores dos arquivos: escolha **Confiar na pasta e continuar**. Se o navegador não abrir a página, entre na aba **Ports** (em português, **Portas**; pode estar no botão **…**), passe o mouse na porta **8000**, chamada **Meu segundo cérebro**, e clique no ícone de globo. Mantenha a visibilidade **Private**.
 
 Nos próximos acessos, retome o mesmo ambiente em [Meus Codespaces](https://github.com/codespaces). Você pode guardar o endereço privado nos favoritos do celular. Ele funciona com sua conta enquanto o ambiente está em execução. O painel lê os arquivos da cópia de trabalho; se fizer edições no site do GitHub, use **Controle do Código-Fonte → Sincronizar Alterações** no Codespace e recarregue o painel.
 
